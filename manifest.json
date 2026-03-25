@@ -1,0 +1,10 @@
+{
+	"id": "claude-token-tracker",
+	"name": "Claude Usage Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Track Claude token usage and get smart recommendations for Free, Pro, Max, and API plans.",
+	"author": "Eric",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
